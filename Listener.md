@@ -32,3 +32,7 @@ listener.subscribe(2);
 This also applies to enums _(first enum element goes first)_.
 
 ## Unsubscribing an Listener
+When unsubscribing a Listener, just call
+```java
+listener.unsubscribe();
+```
