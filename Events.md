@@ -1,9 +1,9 @@
-# Events
 An Event is a class which holds all Data that goes through all subscribed Listeners.
 
 For creating an Event class, you just need to extend your class from `JVent` (from `import cc.lixou.jvent.JVent;`)
 
-> Simple Event Class:
+## Examples
+### Simple Event Class:
 ```java
 import cc.lixou.jvent.JVent;
 
@@ -20,7 +20,7 @@ public class ExampleEvent extends JVent {
 
 }
 ```
-> When using [Lombok](https://projectlombok.org/), it can get even more simplified:
+### When using [Lombok](https://projectlombok.org/), it can get even more simplified:
 ```java
 import cc.lixou.jvent.JVent;
 
