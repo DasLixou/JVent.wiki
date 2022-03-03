@@ -36,3 +36,19 @@ When unsubscribing a Listener, just call
 ```java
 listener.unsubscribe();
 ```
+
+## Autosubscribtion
+When you are annoied of subscribing every listener per hand, then there is a simple solution: **Autosubscribtion**
+```java
+Listener listener = // You can also remove the part with the Variable Declaration
+    new Listener(ExampleEvent.class, exampleEvent -> {
+        // do your stuff here
+    }, true) // When true, it will subscribe automaticly, so you can also pass a comparison in there.
+```
+
+Example for Autosubscribtion with custom Event Priorities:
+```java
+new Listener(ExampleEvent.class, exampleEvent -> {}, true, EventPriority.LOW);
+// or
+new Listener(ExampleEvent.class, exampleEvent -> {}, true, 4);
+```
