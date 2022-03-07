@@ -30,6 +30,7 @@ listener.setPriority(2);
 ```
 **NOTE:** The Listener Priorities starts at 0 (first) and then goes up to maximum of Integer. So `0` will get called before `2`.
 This also applies to enums _(first enum element goes first)_.
+
 **NOTE:** When Changing the Priority after subscribing, make sure to call `listener.resubscribe()` for applying the changes.
 
 ## Unsubscribing an Listener
